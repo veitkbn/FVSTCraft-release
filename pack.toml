@@ -1,0 +1,13 @@
+name = "FVSTCraft"
+version = "1.0.0-rc.1"
+description = "Automatisieren. Erkunden. Zusammen bauen."
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "4b9a30daeb59bd7409d6c1c0d9f4dd707701a6c17b935d3d946e1efdb04ee6c2"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"
