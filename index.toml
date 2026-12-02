@@ -513,6 +513,10 @@ file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
+file = "config/computercraft-server.toml"
+hash = "92a0253375f0c78172efd7944a86a418a030a9985143c746d3833e9f530b71ec"
+
+[[files]]
 file = "config/copycats-client.toml"
 hash = "381f51308cca7e8aaa1aebb9253a6be686f74ebc70d4da39dd7750d2ca2e9598"
 
@@ -833,6 +837,10 @@ file = "config/ftbchunks-world.snbt"
 hash = "ddfc15d73fa54b084c142cbc5c6d6653d17868eb83b1852c0dc69795c9138c6b"
 
 [[files]]
+file = "config/ftbessentials.snbt"
+hash = "2aacd0d9d41c744bece9c9852aca06ff298fb1adf825ce9c12703ccecb8c2f56"
+
+[[files]]
 file = "config/ftblibrary-client.snbt"
 hash = "3f9d29d96c6b4ea748a493dc514aa3974f1992f24addc492e4cc184bfb141c1a"
 
@@ -1005,6 +1013,10 @@ file = "config/moonlight-common.toml"
 hash = "a6d5e783dc1469e925d4cf62f17a94ee2dff4ff025d9ed9e61b129581019cdf3"
 
 [[files]]
+file = "config/movabletracks-common.toml"
+hash = "b7fe34c21cc88628b8fc36ab62ecf2cc60779b8ce1fb8ea55555f16dc6ce4482"
+
+[[files]]
 file = "config/naturalist-client.toml"
 hash = "3d626a28c780c6ff977a43d195335c066d48f4c1e4052a51c6339f86e5975791"
 
@@ -1119,6 +1131,26 @@ hash = "82f5c37e7b989117db5f31fd5159fde1dd31365e77f44b68c4ea55645134881b"
 [[files]]
 file = "config/someassemblyrequired-server.toml"
 hash = "47f098a882e820806feca672fbe6e90ae65bd9b34440d8d723af121c7a3129f6"
+
+[[files]]
+file = "config/sophisticatedbackpacks-common.toml"
+hash = "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f"
+
+[[files]]
+file = "config/sophisticatedbackpacks-server.toml"
+hash = "4ff496487302bbbdb25ca695b352a2bf1fcff7e941fc547948fdfcda85a6ccfb"
+
+[[files]]
+file = "config/sophisticatedcore-common.toml"
+hash = "7497ae2a1b0a1dc0a92d543069a9c25f32e35761c41292a587f49618db80c6d2"
+
+[[files]]
+file = "config/sophisticatedstorage-common.toml"
+hash = "eb331790fc7ad942fc9b60e0039b6fe7f612e07c61a3ef810e99f15c769c9f1b"
+
+[[files]]
+file = "config/sophisticatedstorage-server.toml"
+hash = "81a8d0ff864633a627d8a124e8794fcb7001bc2903d07f56c1f7b26f789577a1"
 
 [[files]]
 file = "config/spark/config.json"
@@ -1315,6 +1347,11 @@ hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
 
 [[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
+metafile = true
+
+[[files]]
 file = "mods/chipped.pw.toml"
 hash = "3024466ae43de66612dc5ec4cfe5b3a273f71cee29fc6940308798a817d561b6"
 metafile = true
@@ -1481,7 +1518,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-essentials.pw.toml"
-hash = "2815f7ddc408a54a3275b6b4c622ea213f6e7c1f719a00dd479d1bc31ebde1e6"
+hash = "6fa984dc1b5905ae909b417ed1cd92d6b536ba4832ed8c8d95aa9d424ad789df"
 metafile = true
 
 [[files]]
@@ -1790,6 +1827,11 @@ hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
 metafile = true
 
 [[files]]
+file = "mods/movable-tracks.pw.toml"
+hash = "ec12b68cdd42d0a1cecab100e33ccfdd21734d85cb66b02a83ded620a6e5cd92"
+metafile = true
+
+[[files]]
 file = "mods/naturalist.pw.toml"
 hash = "3203dddb4424b7f55a499831dc5517886e0061fc2c9aa7aedb908e32eeb3357b"
 metafile = true
@@ -1867,6 +1909,31 @@ metafile = true
 [[files]]
 file = "mods/some-assembly-required.pw.toml"
 hash = "3ee552df830edc21983af39740f267599437cd98a4e37b071413a598716861a8"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks-create-integration.pw.toml"
+hash = "62763719713397981d04896274e48579e8d425d23bf2f1999184072aea53e193"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "8062a4b543571ca0ea341ca25b8e65da3ee447a125316ba8398e9539d41f578e"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "c3f830995508e4d3c6603c8a2eebe65c1578f5fa8b70856f7b6f436a8b68bb3a"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage-create-integration.pw.toml"
+hash = "46ad522d2bea5cc3ab33b826b6c0b6406e4e1e3c4ebc133d69cb0e4b6ebd3dfc"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "9c6bae172957853bb0dbb94e45ddb1012f1571fe03581bce91bbdf6631414c19"
 metafile = true
 
 [[files]]
