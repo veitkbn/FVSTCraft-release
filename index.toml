@@ -1302,6 +1302,11 @@ hash = "491974dc6adba0e893fb755f55dfe833a1076ba49fdf9e4f92b8b9fa069ce9b5"
 metafile = true
 
 [[files]]
+file = "mods/aeinfinitybooster.pw.toml"
+hash = "574dae04638576c574fd3c571258defd7600c9a3b8a37bfa62de1b454aefe70c"
+metafile = true
+
+[[files]]
 file = "mods/another-furniture.pw.toml"
 hash = "ef3367cda8d69ad8e3732bfd4bb6ba437017fda1e2697ce9717bee2055b41234"
 metafile = true
