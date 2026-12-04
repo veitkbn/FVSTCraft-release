@@ -1297,6 +1297,11 @@ file = "kubejs/startup_scripts/process_materials.js"
 hash = "5eadbdf5b1fac8f3866990eb7a5d683a4ab7b80702c2ea8ea62d124e3b30cd26"
 
 [[files]]
+file = "mods/ae2-jei-integration.pw.toml"
+hash = "491974dc6adba0e893fb755f55dfe833a1076ba49fdf9e4f92b8b9fa069ce9b5"
+metafile = true
+
+[[files]]
 file = "mods/another-furniture.pw.toml"
 hash = "ef3367cda8d69ad8e3732bfd4bb6ba437017fda1e2697ce9717bee2055b41234"
 metafile = true
