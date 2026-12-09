@@ -1,4 +1,12 @@
 #List of slots to create or modify.
 #See documentation for syntax: https://docs.illusivesoulworks.com/curios/configuration#slot-configuration
 #
-slots = []
+slots = [
+    "id=charm;size=1;operation=ADD",
+    "id=necklace;size=1;operation=ADD",
+    "id=bracelet;size=1;operation=ADD",
+    "id=belt;size=1;operation=ADD",
+    "id=back;size=1;operation=ADD",
+    "id=body;size=1;operation=ADD",
+    "id=curio;size=1;operation=ADD"
+]

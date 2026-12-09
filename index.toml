@@ -718,7 +718,7 @@ hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
 
 [[files]]
 file = "config/curios-common.toml"
-hash = "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0"
+hash = "97e908cfb74b0545fca9c89db8ce0603103cc7f8cea6804e461ca7b05286145f"
 
 [[files]]
 file = "config/curios-server.toml"
@@ -1337,6 +1337,11 @@ hash = "38bddea8d550568799dd7f208c0bbe10280de3e456016a0d59aa20de112a2345"
 metafile = true
 
 [[files]]
+file = "mods/baguettelib.pw.toml"
+hash = "ad964c7bc216dc509aba7cc617456a340e7746565e79d0cd4fab8a4d31ec95ed"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "fc8954e0d3fa66b917d2c84ee04d07b073a9eb6f719d09e1ff85527c1d61a10e"
 metafile = true
@@ -1354,6 +1359,11 @@ metafile = true
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
+
+[[files]]
+file = "mods/building-wands.pw.toml"
+hash = "21e0b3961bddab970f4b207e115f8e19cddcbab0cda01b9f2de1aa66f772eb3d"
 metafile = true
 
 [[files]]
@@ -1399,6 +1409,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "d951278b55061106e8aa6f27594809bccf43a6974c0a7aeefe5736f3de5d45d0"
+metafile = true
+
+[[files]]
+file = "mods/create-better-train-signals.pw.toml"
+hash = "ae808a901bf8c1e6bb2bf90b5a88716e439ef9910527ef3d2e0eef3007cb7db5"
 metafile = true
 
 [[files]]
@@ -1458,7 +1473,17 @@ metafile = true
 
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
-hash = "c4ff48d283c1ddc80738c21cd3f80895417f0f66b4f2dab332e9f0af178d1f11"
+hash = "97358546fa8b03f054058096de0e595c5fe76b7e76213b720d56377a68fef71e"
+metafile = true
+
+[[files]]
+file = "mods/create-stock-bridge.pw.toml"
+hash = "e04ae91b53c33f6a4dea9ebc82be4255a56460a9e095a3a1fd748434e5dfb3bb"
+metafile = true
+
+[[files]]
+file = "mods/create-train-parts.pw.toml"
+hash = "2df0e06c7f4e5d93e05935ad83394b4b3cea031931ea37246c6486a29c3e5f2e"
 metafile = true
 
 [[files]]
@@ -1493,12 +1518,17 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "85d28e4ad5e272012dccd2a8ffb08b4ac5ac8c66718036daab7a3c88bae5f4fb"
+hash = "e27f562905dd12644addf2213a1e6e9449ed96d10329b246eb48eafc3bf3fefd"
 metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "8983713d5e48424da6d1618449103febfabec144bd8aee27122f8a832b15422f"
+metafile = true
+
+[[files]]
+file = "mods/escalated.pw.toml"
+hash = "528ae7ee97068e0250282f449ee8224ff6f3dfd3b66c50d7651590b43080c7a8"
 metafile = true
 
 [[files]]
@@ -1564,6 +1594,16 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "04fea0f3f55873a7488c64d617762f430744354908e7f385f385d4fa75b535bb"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-carryables.pw.toml"
+hash = "75304c72557dfcb067a5418b06c533253d3b0d117be2e6dca8ae7abe60fd5875"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "6bb2c2ee340c3c55c54b4a10759f2da2ed725998ba70d58176b2e618ba600ee5"
 metafile = true
 
 [[files]]
@@ -1899,11 +1939,6 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "b210b54498abff891f524a0ce32b7b81bfc88043604065bd4ece9e71c36427f4"
-metafile = true
-
-[[files]]
-file = "mods/simple-voice-chat.pw.toml"
-hash = "8eae737eb20a0488e9b57b6a59f0681d142732bcb22fc896ad4e5ff924ec5683"
 metafile = true
 
 [[files]]

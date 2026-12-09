@@ -1,0 +1,13 @@
+name = "Create: Better Train Signals"
+filename = "bettertrainsignals-neoforge-0.2.0-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "64400e17b36ca47f6cbff0408d42a56afd40a13f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10046077
+project-id = 1846761
