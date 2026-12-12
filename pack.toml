@@ -1,12 +1,12 @@
 name = "FVSTCraft"
-version = "1.1.0"
+version = "1.1.1"
 description = "Automatisieren. Erkunden. Zusammen bauen."
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8f3783aff0fa86813d28966cb74e2aa456e2b52e3552ed01bdd3c28436e94848"
+hash = "0840c4e168f2c3b81e7043b16eea32ed936ed79040aa847d434a657ed35697b9"
 
 [versions]
 minecraft = "1.21.1"
